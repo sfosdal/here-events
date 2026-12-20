@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#edf1f4" data-light="#edf1f4">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#141a20" data-dark="#141a20">
+<script>
+  try { var t = localStorage.getItem('here-theme'); if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t; } catch (e) {}
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-BTQFXS68HN"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-BTQFXS68HN');
+</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4058649258846072" crossorigin="anonymous"></script>
+<title>here.events</title>
+<meta name="description" content="Local events, one city at a time: what's on at the arenas, stadiums, theatres and music rooms of each covered city, with the home teams' seasons — a calendar, iCal feeds and an embeddable widget per city.">
+<link rel="canonical" href="https://here.events/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="here.events">
+<meta property="og:title" content="here.events">
+<meta property="og:description" content="Local events, one city at a time — pick your city on the map.">
+<meta property="og:url" content="https://here.events/">
+<meta property="og:image" content="https://here.events/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="gw-mark" viewBox="0 0 576 576">
+    <g fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M300.19 51.03A26 26 0 0 1 275.81 51.03L235.63 29.71A26 26 0 0 0 210.57 30.08L103.63 91.02A26 26 0 0 0 90.5 113.61L90.5 161.4A26 26 0 0 1 77.38 183.98L39.62 205.52A26 26 0 0 0 26.5 228.1L26.5 347.9A26 26 0 0 0 39.62 370.48L77.38 392.02A26 26 0 0 1 90.5 414.6L90.5 462.39A26 26 0 0 0 103.63 484.98L210.57 545.92A26 26 0 0 0 235.63 546.29L275.81 524.97A26 26 0 0 1 300.19 524.97L340.37 546.29A26 26 0 0 0 365.43 545.92L472.37 484.98A26 26 0 0 0 485.5 462.39L485.5 414.6A26 26 0 0 1 498.62 392.02L536.38 370.48A26 26 0 0 0 549.5 347.9L549.5 228.1A26 26 0 0 0 536.38 205.52L498.62 183.98A26 26 0 0 1 485.5 161.4L485.5 113.61A26 26 0 0 0 472.37 91.02L365.43 30.08A26 26 0 0 0 340.37 29.71L300.19 51.03Z"/>
+      <path d="M288 57.5L288 177.5"/>
+      <path d="M288 518.5L288 403.5"/>
+      <path d="M90.5 176.5L144.63 204.58A26 26 0 0 0 169.19 204.26L209.58 181.92A26 26 0 0 0 223 159.17L223 101.5L158.5 137.5"/>
+      <path d="M485.5 176.5L431.37 204.58A26 26 0 0 1 406.81 204.26L366.42 181.92A26 26 0 0 1 353 159.17L353 101.5L417.5 137.5"/>
+      <path d="M157 211L157 287.5"/>
+      <path d="M419 211L419 287.5"/>
+      <path d="M90.5 399.5L144.63 371.42A26 26 0 0 1 169.19 371.74L209.58 394.08A26 26 0 0 1 223 416.83L223 474.5L158.5 438.5"/>
+      <path d="M485.5 399.5L431.37 371.42A26 26 0 0 0 406.81 371.74L366.42 394.08A26 26 0 0 0 353 416.83L353 474.5L417.5 438.5"/>
+      <path d="M26.5 288L92 325.5L92 250.5"/>
+      <path d="M549.5 288L484 325.5L484 250.5"/>
+    </g>
+  </symbol>
+</svg>
+
+<div class="fold">
+<header class="masthead">
+  <div class="masthead-text">
+    <p class="eyebrow">Local events, one city at a time</p>
+    <h1>here<span class="dot">.</span>events</h1>
+  </div>
+  <div class="masthead-tools">
+    <a class="list-pill" href="#citySheet" aria-haspopup="dialog" aria-controls="citySheet">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11"/><circle cx="4.5" cy="6" r="1" fill="currentColor"/><circle cx="4.5" cy="12" r="1" fill="currentColor"/><circle cx="4.5" cy="18" r="1" fill="currentColor"/></svg>
+      City List
+    </a>
+    <a class="list-pill" href="#activitySheet" aria-haspopup="dialog" aria-controls="activitySheet">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>
+      By Activity
+    </a>
+    <div id="themeToggle" class="theme-toggle" role="radiogroup" aria-label="Color theme" data-active="system">
+      <button type="button" role="radio" aria-checked="true" data-theme="light" title="Light">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      </button>
+      <button type="button" role="radio" aria-checked="false" data-theme="dark" title="Dark">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      </button>
+      <button type="button" role="radio" aria-checked="false" data-theme="system" title="System">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg>
+      </button>
+      <span class="theme-knob" aria-hidden="true"></span>
+    </div>
+  </div>
+</header>
+
+<figure class="map">
+  <div class="map-stage">
+    <svg id="usMap" role="img" aria-label="The covered cities on a map of the United States" aria-describedby="mapDesc" preserveAspectRatio="xMidYMid meet"><desc id="mapDesc">Zoom with the wheel, a pinch or the buttons, drag to pan; the crosshair zooms to where you are.</desc></svg>
+    <div class="zoom" role="group" aria-label="Zoom the map">
+      <button type="button" id="zoomIn" title="Zoom in (+)" aria-label="Zoom in">+</button>
+      <button type="button" id="zoomOut" title="Zoom out (−)" aria-label="Zoom out" disabled>−</button>
+      <button type="button" id="zoomReset" title="The whole country (0)" aria-label="Show the whole country" disabled>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9V5a2 2 0 0 1 2-2h4M15 3h4a2 2 0 0 1 2 2v4M21 15v4a2 2 0 0 1-2 2h-4M9 21H5a2 2 0 0 1-2-2v-4"/></svg>
+      </button>
+      <button type="button" id="zoomLocate" title="Zoom to my location" aria-label="Zoom to my location and show the nearest city">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="2" fill="currentColor" stroke="none"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg>
+      </button>
+    </div>
+  </div>
+</figure>
+</div>
+
+<section id="digest" class="digest" aria-labelledby="digestTitle">
+  <div class="digest-inner">
+    <h2 id="digestTitle">What's on, city by city</h2>
+    <p class="digest-lede">here.events lists what's on at the arenas, stadiums, theatres, clubs and music venues of 33 cities and neighbourhoods, with the home teams' schedules beside them. Every site is rebuilt each day from the venues' own calendars, the ticket sellers and the leagues' schedules, and each has a list and a month view, a calendar feed for your phone and a widget to embed on your own site. There is nothing to sign up for.</p>
+    <p class="digest-lede">Right now: <strong>17,696 upcoming events at 530 venues</strong>. Updated November 14, 2026.</p>
+    <div class="digest-groups">
+        <section class="digest-group"><h3>Alaska</h3>
+          <article class="digest-site"><h4><a href="https://anchorage.here.events/">Anchorage</a></h4><p class="digest-count">99 upcoming events at 8 venues</p><ul><li><time datetime="2026-11-19">Thu, Nov 19</time><p>Parlor In The Round <span>at Bear Tooth Theatrepub</span></p></li><li><time datetime="2026-11-19">Thu, Nov 19</time><p>Anchorage Wolverines vs Springfield Jr. Blues <span>at Sullivan Arena</span></p></li><li><time datetime="2026-11-19">Thu, Nov 19</time><p>Thursday Night Fights:Boxing <span>at Egan Center</span></p></li></ul></article>
+        </section>
+        <section class="digest-group"><h3>California</h3>
+          <article class="digest-site"><h4><a href="https://sandiego.here.events/">San Diego</a></h4><p class="digest-count">1,206 upcoming events at 27 venues</p><ul><li><time datetime="2026-11-14">Sat, Nov 14</time><p>Bluey's Big Play <span>at Balboa Theatre</span></p></li><li><time datetime="2026-11-14">Sat, Nov 14</time><p>How the Grinch Stole Christmas (Touring) <span>at The Old Globe</span></p></li><li><time datetime="2026-11-14">Sat, Nov 14</time><p>Robin Henkel <span>at Humphreys Backstage Live</span></p></li></ul></article>
+        </section>
+        <section class="digest-group"><h3>Colorado</h3>
+          <article class="digest-site"><h4><a href="https://denver.here.events/">Denver</a></h4><p class="digest-count">1,297 upcoming events at 31 venues</p><ul><li><time datetime="2026-11-14">Sat, Nov 14</time><p>Disney On Ice presents Find Your Hero <span>at Ball Arena</span></p></li><li><time datetime="2026-11-14">Sat, Nov 14</time><p>Warren Miller's Days Off - Day 3 Afternoon <span>at Boulder Theater</span></p></li><li><time datetime="2026-11-14">Sat, Nov 14</time><p>Fortune Feimster: Takin' Care of Biscuits Live Special Taping <span>at Paramount Theatre</span></p></li></ul></article>
+        </section>
+        <section class="digest-group"><h3>Florida</h3>
+          <article class="digest-site"><h4><a href="https://miami.here.events/">Miami</a></h4><p class="digest-count">1,111 upcoming events at 44 venues</p><ul><li><time datetime="2026-11-15">Sun, Nov 15</time><p>Choque de Gigantes: Tiburones vs Magallanes <span>at loanDepot park</span></p></li><li><time datetime="2026-11-15">Sun, Nov 15</time><p>Hamilton (Touring) <span>at Broward Center</span></p></li><li><time datetime="2026-11-15">Sun, Nov 15</time><p>Club 1BD Miami ft. Chvmeleon, Hunny Bee, Pressure Point, &amp; Spinelli <span>at ZeyZey</span></p></li></ul></article>
+        </section>
+        <section class="digest-group"><h3>Georgia</h3>
+          <article class="digest-site"><h4><a href="https://atlanta.here.events/">Atlanta</a></h4><p class="digest-count">1,234 upcoming events at 27 venues</p><ul><li><time datetime="2026-11-15">Sun, Nov 15</time><p>Atlanta Falcons v Kansas City Chiefs <span>at Mercedes-Benz Stadium</span></p></li><li><time datetime="2026-11-15">Sun, Nov 15</time><p>Fauré's Requiem with ASO <span>at Atlanta Symphony Hall</span></p></li><li><time datetime="2026-11-15">Sun, Nov 15</time><p>Atlanta Opera Presents Silent Night <span>at Cobb Energy Centre</span></p></li></ul></article>
+        </section>
+        <section class="digest-group"><h3>Hawaii</h3>
+          <article class="digest-site"><h4><a href="https://hawaii.here.events/">All Islands</a><small>Hawaiʻi</small></h4><p class="digest-count">751 upcoming events at 50 venues</p><ul><li><time datetime="2026-11-14">Sat, Nov 14</time><p>100% Pure Kona Coffee Half Marathon — Coconut Grove Marketplace <span>at Kona Coffee Cultural Festival</span></p></li><li><time datetime="2026-11-14">Sat, Nov 14</time><p>Create ʻAPUtunity Experience <span>at Bishop Museum</span></p></li><li><time datetime="2026-11-14">Sat, Nov 14</time><p>ʻUkulele Concert and Kanikapila <span>at Hawaiʻi Volcanoes National Park</span></p></li></ul></article>
+          <article class="digest-site"><h4><a href="https://bigisland.here.events/">Big Island</a></h4><p class="digest-count">235 upcoming events at 17 venues</p><ul><li><time datetime="2026-11-14">Sat, Nov 14</time><p>100% Pure Kona Coffee Half Marathon — Coconut Grove Marketplace <span>at Kona Coffee Cultural Festival</span></p></li><li><time datetime="2026-11-14">Sat, Nov 14</time><p>ʻUkulele Concert and Kanikapila <span>at Hawaiʻi Volcanoes National Park</span></p></li><li><time datetime="2026-11-14">Sat, Nov 14</time><p>Jam Without a Plan with Brittni Paiva <span>at Kahilu Theatre</span></p></li></ul></article>
+          <article class="digest-site"><h4><a href="https://honolulu.here.events/">Honolulu</a></h4><p class="digest-count">366 upcoming events at 21 venues</p><ul><li><time datetime="2026-11-14">Sat, Nov 14</time><p>Create ʻAPUtunity Experience <span>at Bishop Museum</span></p></li><li><time datetime="2026-11-14">Sat, Nov 14</time><p>It’s Giving…Market by Honolulu Maker’s Market <span>at SALT at Our Kakaʻako</span></p></li><li><time datetime="2026-11-14">Sat, Nov 14</time><p>Hawaii Market Expo <span>at Blaisdell Exhibition Hall</span></p></li></ul></article>
+          <article class="digest-site"><h4><a href="https://maui.here.events/">Maui</a></h4><p class="digest-count">150 upcoming events at 12 venues</p><ul><li><time datetime="2026-11-14">Sat, Nov 14</time><p>Maui OnStage Education &amp; Youth Program presents “The Enchanted Bookshop” <span>at ProArts Playhouse</span></p></li><li><time datetime="2026-11-14">Sat, Nov 14</time><p>Lahaina Hula Show <span>at Lahaina Cannery Mall</span></p></li><li><time datetime="2026-11-14">Sat, Nov 14</time><p>46th Annual HAWAIʻI International Film Festival (Hiff) <span>at Maui Arts &amp; Cultural Center</span></p></li></ul></article>
+        </section>
+        <section class="digest-group"><h3>Illinois</h3>
+          <article class="digest-site"><h4><a href="https://chicago.here.events/">Chicago</a></h4><p class="digest-count">1,790 upcoming events at 48 venues</p><ul><li><time datetime="2026-11-15">Sun, Nov 15</time><p>Jersey Boys (Chicago) <span>at CIBC Theatre</span></p></li><li><time datetime="2026-11-15">Sun, Nov 15</time><p>TravisMathew Legends Classic presented by Old Trapper <span>at United Center</span></p></li><li><time datetime="2026-11-15">Sun, Nov 15</time><p>A Midsummer Night's Dream <span>at Chicago Shakespeare</span></p></li></ul></article>
+        </section>
+        <section class="digest-group"><h3>Missouri</h3>
+          <article class="digest-site"><h4><a href="https://stlouis.here.events/">St. Louis</a></h4><p class="digest-count">580 upcoming events at 19 venues</p><ul><li><time datetime="2026-11-15">Sun, Nov 15</time><p>Saint Louis Billiken Mens Basketball vs. High Point Men's Basketball <span>at Chaifetz Arena</span></p></li><li><time datetime="2026-11-15">Sun, Nov 15</time><p>Flying House <span>at Blueberry Hill Duck Room</span></p></li><li><time datetime="2026-11-15">Sun, Nov 15</time><p>Sam Grisman Project <span>at The Sheldon</span></p></li></ul></article>
+        </section>
+        <section class="digest-group"><h3>Nebraska</h3>
+          <article class="digest-site"><h4><a href="https://lincoln.here.events/">Lincoln</a></h4><p class="digest-count">123 upcoming events at 7 venues</p><ul><li><time datetime="2026-11-15">Sun, Nov 15</time><p>Hot Wheels Monster Trucks Live Glow-N-Fire <span>at Pinnacle Bank Arena</span></p></li><li><time datetime="2026-11-17">Tue, Nov 17</time><p>Nebraska Cornhuskers Womens Volleyball vs. Minnesota Gophers Womens Volleyball <span>at Bob Devaney Sports Center</span></p></li><li><time datetime="2026-11-18">Wed, Nov 18</time><p>A Killer's Confession, Dizasterpiece, Dead Things, Sister Scarlet, Bleeding Horizon <span>at Bourbon Theatre</span></p></li></ul></article>
+          <article class="digest-site"><h4><a href="https://omaha.here.events/">Omaha</a></h4><p class="digest-count">311 upcoming events at 9 venues</p><ul><li><time datetime="2026-11-15">Sun, Nov 15</time><p>Omaha Holiday Boutique 2026 <span>at CHI Health Center Omaha</span></p></li><li><time datetime="2026-11-15">Sun, Nov 15</time><p>Black Violin <span>at Holland Performing Arts Center</span></p></li><li><time datetime="2026-11-15">Sun, Nov 15</time><p>Cheap Trick: All Washed Up Tour <span>at The Astro Theater</span></p></li></ul></article>
+        </section>
+        <section class="digest-group"><h3>Nevada</h3>
+          <article class="digest-site"><h4><a href="https://lasvegas.here.events/">Las Vegas</a></h4><p class="digest-count">1,039 upcoming events at 33 venues</p><ul><li><time datetime="2026-11-14">Sat, Nov 14</time><p>The Book of Mormon (Touring) <span>at The Venetian Theatre</span></p></li><li><time datetime="2026-11-14">Sat, Nov 14</time><p>Chase Petra <span>at Grey Witch</span></p></li><li><time datetime="2026-11-14">Sat, Nov 14</time><p>Henderson Silver Knights vs. Calgary Wranglers <span>at Lee's Family Forum</span></p></li></ul></article>
+        </section>
+        <section class="digest-group"><h3>Oregon</h3>
+          <article class="digest-site"><h4><a href="https://bend.here.events/">Bend</a></h4><p class="digest-count">106 upcoming events at 7 venues</p><ul><li><time datetime="2026-11-14">Sat, Nov 14</time><p>Emily Scott Robinson <span>at Volcanic Theatre Pub</span></p></li><li><time datetime="2026-11-14">Sat, Nov 14</time><p>Bend Comedy Festival Presents: Bo Johnson <span>at Tower Theatre</span></p></li><li><time datetime="2026-11-14">Sat, Nov 14</time><p>Goodnight, Texas <span>at The Belfry</span></p></li></ul></article>
+          <article class="digest-site"><h4><a href="https://eugene.here.events/">Eugene</a></h4><p class="digest-count">292 upcoming events at 15 venues</p><ul><li><time datetime="2026-11-14">Sat, Nov 14</time><p>Oregon Ducks Football vs. University of Michigan Wolverines Football <span>at Autzen Stadium</span></p></li><li><time datetime="2026-11-14">Sat, Nov 14</time><p>Rodgers &amp; Hammerstein's The Sound of Music Sing-A-Long <span>at Hult Center</span></p></li><li><time datetime="2026-11-14">Sat, Nov 14</time><p>UO Jazz Ensembles <span>at Beall Concert Hall</span></p></li></ul></article>
+          <article class="digest-site"><h4><a href="https://portland.here.events/">Portland</a></h4><p class="digest-count">822 upcoming events at 20 venues</p><ul><li><time datetime="2026-11-14">Sat, Nov 14</time><p>Leapin’ Louie: The Upside Down Ocean <span>at Alberta Rose Theatre</span></p></li><li><time datetime="2026-11-14">Sat, Nov 14</time><p>Earlybirds Club <span>at Wonder Ballroom</span></p></li><li><time datetime="2026-11-14">Sat, Nov 14</time><p>Leanna Firestone <span>at Hawthorne Theatre</span></p></li></ul></article>
+          <article class="digest-site"><h4><a href="https://salem.here.events/">Salem</a></h4><p class="digest-count">63 upcoming events at 5 venues</p><ul><li><time datetime="2026-11-18">Wed, Nov 18</time><p>Straight No Chaser <span>at Elsinore Theatre</span></p></li><li><time datetime="2026-11-20">Fri, Nov 20</time><p>Charles Dickens Writes A Christmas Carol <span>at Pentacle Theatre</span></p></li><li><time datetime="2026-11-20">Fri, Nov 20</time><p>Disney Skate Night <span>at The Madhouse</span></p></li></ul></article>
+        </section>
+        <section class="digest-group"><h3>Puerto Rico</h3>
+          <article class="digest-site"><h4><a href="https://sanjuan.here.events/">San Juan</a></h4><p class="digest-count">147 upcoming events at 9 venues</p><ul><li><time datetime="2026-11-15">Sun, Nov 15</time><p>Christmas Bazaar <span>at Vivo Beach Club</span></p></li><li><time datetime="2026-11-15">Sun, Nov 15</time><p>Luis Perico Ortiz Te Llegó la Trulla <span>at Moneró Café Teatro</span></p></li><li><time datetime="2026-11-15">Sun, Nov 15</time><p>Cangrejeros de Santurce vs Criollos de Caguas <span>at Estadio Hiram Bithorn</span></p></li></ul></article>
+        </section>
+        <section class="digest-group"><h3>Quintana Roo, Mexico</h3>
+          <article class="digest-site"><h4><a href="https://cancun.here.events/">Cancún</a></h4><p class="digest-count">38 upcoming events at 6 venues</p><ul><li><time datetime="2026-11-15">Sun, Nov 15</time><p>Conversando con el Diablo <span>at Teatro de la Ciudad, Playa del Carmen</span></p></li><li><time datetime="2026-11-15">Sun, Nov 15</time><p>&quot;Aluxe Fest 2026&quot; Festival de Música <span>at Elsewhere in Cancún</span></p></li><li><time datetime="2026-11-18">Wed, Nov 18</time><p>Una Noche De-Mente - Cancún - 18 de noviembre <span>at Teatro de Cancún</span></p></li></ul></article>
+        </section>
+        <section class="digest-group"><h3>Texas</h3>
+          <article class="digest-site"><h4><a href="https://austin.here.events/">Austin</a></h4><p class="digest-count">675 upcoming events at 25 venues</p><ul><li><time datetime="2026-11-15">Sun, Nov 15</time><p>Aftershock Sat: Max Styler + SG Lewis <span>at The Concourse Project</span></p></li><li><time datetime="2026-11-15">Sun, Nov 15</time><p>Austin Spurs vs Memphis Hustle <span>at H-E-B Center</span></p></li><li><time datetime="2026-11-15">Sun, Nov 15</time><p>Clara La San - Chosen Silences Tour Fall 2026 <span>at Emo's</span></p></li></ul></article>
+        </section>
+        <section class="digest-group"><h3>Washington</h3>
+          <article class="digest-site"><h4><a href="https://everett.here.events/">Everett</a></h4><p class="digest-count">1,485 upcoming events at 19 venues</p><ul><li><time datetime="2026-11-14">Sat, Nov 14</time><p>Glass &amp; Glow: Stained Glass Workshop <span>at Schack Art Center</span></p></li><li><time datetime="2026-11-14">Sat, Nov 14</time><p>Saturday D&amp;D Group (Evergreen Branch) <span>at Everett Public Library</span></p></li><li><time datetime="2026-11-14">Sat, Nov 14</time><p>Skate America - Rhythm Dance and Women's Short Program <span>at Angel of the Winds Arena</span></p></li></ul></article>
+          <article class="digest-site"><h4><a href="https://forks.here.events/">Forks</a></h4><p class="digest-count">4 upcoming events at 1 venue</p><ul><li><time datetime="2027-02-19">Fri, Feb 19</time><p>The Simon &amp; Garfunkel Story (Touring) <span>at Skookum Creek Event Center</span></p></li></ul></article>
+          <article class="digest-site"><h4><a href="https://lqa.seattle.here.events/">Lower Queen Anne</a><small>Seattle</small></h4><p class="digest-count">1,441 upcoming events at 20 venues</p><ul><li><time datetime="2026-11-14">Sat, Nov 14</time><p>Seattle Hmong New Year <span>at Seattle Center</span></p></li><li><time datetime="2026-11-14">Sat, Nov 14</time><p>You Can See Everything <span>at SIFF Cinema Uptown</span></p></li><li><time datetime="2026-11-14">Sat, Nov 14</time><p>Eureka Day <span>at Seattle Rep</span></p></li></ul></article>
+          <article class="digest-site"><h4><a href="https://pioneersquare.seattle.here.events/">Pioneer Square</a><small>Seattle</small></h4><p class="digest-count">286 upcoming events at 14 venues</p><ul><li><time datetime="2026-11-14">Sat, Nov 14</time><p>Kindling: Bookbinding Workshop <span>at Around Pioneer Square</span></p></li><li><time datetime="2026-11-14">Sat, Nov 14</time><p>Waterfront Park Firepit Socials <span>at Waterfront Park</span></p></li><li><time datetime="2026-11-14">Sat, Nov 14</time><p>Dogstrum • Martyr Party • Hillside ’77 <span>at Central Saloon</span></p></li></ul></article>
+          <article class="digest-site"><h4><a href="https://portangeles.here.events/">Port Angeles</a></h4><p class="digest-count">39 upcoming events at 1 venue</p><ul><li><time datetime="2026-11-14">Sat, Nov 14</time><p>Battle of the Bands <span>at Field Arts &amp; Events Hall</span></p></li></ul></article>
+          <article class="digest-site"><h4><a href="https://pullman.here.events/">Pullman</a></h4><p class="digest-count">32 upcoming events at 6 venues</p><ul><li><time datetime="2026-11-14">Sat, Nov 14</time><p>Washington State Cougars Basketball vs Northwest University Eagles <span>at Beasley Coliseum</span></p></li><li><time datetime="2026-11-14">Sat, Nov 14</time><p>Idaho Vandals Football vs. UC Davis Aggies Football <span>at Kibbie Dome</span></p></li><li><time datetime="2026-11-14">Sat, Nov 14</time><p>Washington State  Cougars Football vs. Colorado State University Rams Football <span>at Martin Stadium</span></p></li></ul></article>
+          <article class="digest-site"><h4><a href="https://seattle.here.events/">Seattle</a></h4><p class="digest-count">2,903 upcoming events at 66 venues</p><ul><li><time datetime="2026-11-14">Sat, Nov 14</time><p>Kindling: Bookbinding Workshop <span>at Around Pioneer Square</span></p></li><li><time datetime="2026-11-14">Sat, Nov 14</time><p>Seattle Hmong New Year <span>at Seattle Center</span></p></li><li><time datetime="2026-11-14">Sat, Nov 14</time><p>SP 201: Poster Printing <span>at The Vera Project</span></p></li></ul></article>
+          <article class="digest-site"><h4><a href="https://spokane.here.events/">Spokane</a></h4><p class="digest-count">210 upcoming events at 11 venues</p><ul><li><time datetime="2026-11-14">Sat, Nov 14</time><p>The Music Man (Touring) - Age Recommendation: 6 and Over <span>at First Interstate Center for the Arts</span></p></li><li><time datetime="2026-11-14">Sat, Nov 14</time><p>Foy Vance World Tour | 2026 &amp; 2027 <span>at Knitting Factory</span></p></li><li><time datetime="2026-11-15">Sun, Nov 15</time><p>Three Days Grace - Alienation Tour  <span>at Spokane Arena</span></p></li></ul></article>
+        </section>
+        <section class="digest-group"><h3>Wisconsin</h3>
+          <article class="digest-site"><h4><a href="https://greenbay.here.events/">Green Bay</a></h4><p class="digest-count">236 upcoming events at 6 venues</p><ul><li><time datetime="2026-11-15">Sun, Nov 15</time><p>Bart Starr Plaza Tailgate Party <span>at Resch Center</span></p></li><li><time datetime="2026-11-15">Sun, Nov 15</time><p>Green Bay Packers vs. Minnesota Vikings <span>at Lambeau Field</span></p></li><li><time datetime="2026-11-15">Sun, Nov 15</time><p>360 ALLSTARS Urban Circus <span>at Fox Cities P.A.C.</span></p></li></ul></article>
+          <article class="digest-site"><h4><a href="https://lacrosse.here.events/">La Crosse</a></h4><p class="digest-count">48 upcoming events at 4 venues</p><ul><li><time datetime="2026-11-18">Wed, Nov 18</time><p>Cirque Musica Holiday Wonderland <span>at Mayo Civic Center</span></p></li><li><time datetime="2026-11-20">Fri, Nov 20</time><p>Roots and Boots - 90's Electric Throwdown <span>at Treasure Island Resort &amp; Casino</span></p></li><li><time datetime="2026-12-03">Thu, Dec 3</time><p>NUTCRACKER! Magical Christmas Ballet <span>at RCU Theatre</span></p></li></ul></article>
+          <article class="digest-site"><h4><a href="https://madison.here.events/">Madison</a></h4><p class="digest-count">261 upcoming events at 11 venues</p><ul><li><time datetime="2026-11-15">Sun, Nov 15</time><p>Wisconsin Badgers Mens Basketball vs. Coastal Carolina Chanticleers Mens Basketball <span>at Kohl Center</span></p></li><li><time datetime="2026-11-15">Sun, Nov 15</time><p>Victor Wooten &amp; The Wooten Brothers <span>at Majestic Theatre</span></p></li><li><time datetime="2026-11-15">Sun, Nov 15</time><p>almost monday <span>at High Noon Saloon</span></p></li></ul></article>
+          <article class="digest-site"><h4><a href="https://milwaukee.here.events/">Milwaukee</a></h4><p class="digest-count">772 upcoming events at 19 venues</p><ul><li><time datetime="2026-11-15">Sun, Nov 15</time><p>Wild Kratts Live! 2.0 <span>at Miller High Life Theatre</span></p></li><li><time datetime="2026-11-15">Sun, Nov 15</time><p>Lightris / Sero / ¡un1c0rnz1nth3grayv! &amp; mycatatetfoutayobrainz Split Set / Foenem / Bullshit Nonsense / Left For Dead / Mochi Voodoo <span>at X-Ray Arcade</span></p></li><li><time datetime="2026-11-15">Sun, Nov 15</time><p>LUCY (Cooper B. Handy) • Gods Wisdom • Creature Weather <span>at Cactus Club</span></p></li></ul></article>
+        </section>
+        <section class="digest-group digest-activity"><h3>By Activity</h3>
+          <article class="digest-site"><h4><a href="https://tango.here.events/">Tango</a><small>tango.here.events</small></h4><p class="digest-count">1,243 upcoming events</p><p class="digest-note">Milongas, prácticas, festivals and Buenos Aires tours across the US and Canada</p><ul><li><time datetime="2026-11-14">Sat, Nov 14</time><p>Mariela's Practica <span>in New York, NY</span></p></li><li><time datetime="2026-11-14">Sat, Nov 14</time><p>Milonga - Tangueria <span>in Montréal, QC</span></p></li><li><time datetime="2026-11-14">Sat, Nov 14</time><p>Tango, Beginner Level with Monica Caivano &amp; Gustavo Simplis at Esquina Tango <span>in Austin, TX</span></p></li></ul></article>
+          <article class="digest-site"><h4><a href="https://curling.events/">Curling</a><small>curling.events</small></h4><p class="digest-count">1,497 upcoming events</p><p class="digest-note">Bonspiels, championships and the Grand Slam, from the clubs to the worlds</p><ul><li><time datetime="2026-11-14">Sat, Nov 14</time><p>Fall Saturday Morning Doubles <span>in Racine, WI</span></p></li><li><time datetime="2026-11-14">Sat, Nov 14</time><p>Learn to Curl 2 <span>in McKees Rocks, PA</span></p></li><li><time datetime="2026-11-14">Sat, Nov 14</time><p>Individual Try Curling Event <span>in Seattle, WA</span></p></li></ul></article>
+        </section>
+    </div>
+    <p class="digest-links"><a href="https://seattle.here.events/about.html">About here.events</a> <a href="https://seattle.here.events/faq.html">FAQ</a> <a href="https://seattle.here.events/how.html">How It’s Made</a> <a href="changelog/">Changelog</a> <a href="privacy/">Privacy</a> <a href="mailto:hello@here.events">Contact</a></p>
+  </div>
+</section>
+
+<div id="citySheet" class="sheet city-sheet" hidden>
+  <div class="sheet-back"></div>
+  <div class="sheet-card" role="dialog" aria-modal="true" aria-labelledby="citySheetTitle" tabindex="-1">
+    <p class="sheet-venue">here.events</p>
+    <h2 class="sheet-title" id="citySheetTitle">All Cities</h2>
+    <div id="cityGroups" class="city-groups">
+      <section><h3>Alaska</h3><ul>
+        <li><a href="https://anchorage.here.events/">Anchorage</a></li>
+      </ul></section>
+      <section><h3>California</h3><ul>
+        <li><a href="https://sandiego.here.events/">San Diego</a></li>
+        <li class="is-soon"><span title="Coming soon">San Francisco</span><small>soon</small></li>
+        <li class="is-soon"><span title="Coming soon">Santa Barbara</span><small>soon</small></li>
+      </ul></section>
+      <section><h3>Colorado</h3><ul>
+        <li><a href="https://denver.here.events/">Denver</a></li>
+      </ul></section>
+      <section><h3>Florida</h3><ul>
+        <li><a href="https://miami.here.events/">Miami</a></li>
+      </ul></section>
+      <section><h3>Georgia</h3><ul>
+        <li><a href="https://atlanta.here.events/">Atlanta</a></li>
+      </ul></section>
+      <section><h3>Hawaii</h3><ul>
+        <li><a href="https://hawaii.here.events/">All Islands</a><small>Hawaiʻi</small></li>
+        <li><a href="https://bigisland.here.events/">Big Island</a></li>
+        <li><a href="https://honolulu.here.events/">Honolulu</a></li>
+        <li><a href="https://maui.here.events/">Maui</a></li>
+      </ul></section>
+      <section><h3>Illinois</h3><ul>
+        <li><a href="https://chicago.here.events/">Chicago</a></li>
+      </ul></section>
+      <section><h3>Louisiana</h3><ul>
+        <li class="is-soon"><span title="Coming soon">New Orleans</span><small>soon</small></li>
+      </ul></section>
+      <section><h3>Massachusetts</h3><ul>
+        <li class="is-soon"><span title="Coming soon">Boston</span><small>soon</small></li>
+      </ul></section>
+      <section><h3>Missouri</h3><ul>
+        <li><a href="https://stlouis.here.events/">St. Louis</a></li>
+      </ul></section>
+      <section><h3>Nebraska</h3><ul>
+        <li><a href="https://lincoln.here.events/">Lincoln</a></li>
+        <li><a href="https://omaha.here.events/">Omaha</a></li>
+      </ul></section>
+      <section><h3>Nevada</h3><ul>
+        <li><a href="https://lasvegas.here.events/">Las Vegas</a></li>
+      </ul></section>
+      <section><h3>New York</h3><ul>
+        <li class="is-soon"><span title="Coming soon">New York</span><small>soon</small></li>
+      </ul></section>
+      <section><h3>Oregon</h3><ul>
+        <li><a href="https://bend.here.events/">Bend</a></li>
+        <li><a href="https://eugene.here.events/">Eugene</a></li>
+        <li><a href="https://portland.here.events/">Portland</a></li>
+        <li><a href="https://salem.here.events/">Salem</a></li>
+      </ul></section>
+      <section><h3>Puerto Rico</h3><ul>
+        <li><a href="https://sanjuan.here.events/">San Juan</a></li>
+      </ul></section>
+      <section><h3>Quintana Roo, Mexico</h3><ul>
+        <li><a href="https://cancun.here.events/">Cancún</a></li>
+      </ul></section>
+      <section><h3>Tennessee</h3><ul>
+        <li class="is-soon"><span title="Coming soon">Nashville</span><small>soon</small></li>
+      </ul></section>
+      <section><h3>Texas</h3><ul>
+        <li><a href="https://austin.here.events/">Austin</a></li>
+        <li class="is-soon"><span title="Coming soon">Dallas</span><small>soon</small></li>
+      </ul></section>
+      <section><h3>Washington</h3><ul>
+        <li><a href="https://everett.here.events/">Everett</a></li>
+        <li><a href="https://forks.here.events/">Forks</a></li>
+        <li><a href="https://leavenworth.here.events/">Leavenworth</a></li>
+        <li><a href="https://lqa.seattle.here.events/">Lower Queen Anne</a><small>Seattle</small></li>
+        <li><a href="https://pioneersquare.seattle.here.events/">Pioneer Square</a><small>Seattle</small></li>
+        <li><a href="https://portangeles.here.events/">Port Angeles</a></li>
+        <li><a href="https://pullman.here.events/">Pullman</a></li>
+        <li><a href="https://seattle.here.events/">Seattle</a></li>
+        <li><a href="https://spokane.here.events/">Spokane</a></li>
+      </ul></section>
+      <section><h3>Wisconsin</h3><ul>
+        <li><a href="https://greenbay.here.events/">Green Bay</a></li>
+        <li><a href="https://lacrosse.here.events/">La Crosse</a></li>
+        <li><a href="https://madison.here.events/">Madison</a></li>
+        <li><a href="https://milwaukee.here.events/">Milwaukee</a></li>
+      </ul></section>
+    </div>
+    <p class="source-note">Map outline, state lines and lakes from <a href="https://www.naturalearthdata.com/" target="_blank" rel="noopener">Natural Earth</a> (1:50m, and 1:10m once zoomed in), public domain.</p>
+    <button type="button" class="city-close">Close</button>
+  </div>
+</div>
+
+<div id="activitySheet" class="sheet activity-sheet" hidden>
+  <div class="sheet-back"></div>
+  <div class="sheet-card" role="dialog" aria-modal="true" aria-labelledby="activitySheetTitle" tabindex="-1">
+    <p class="sheet-venue">here.events</p>
+    <h2 class="sheet-title" id="activitySheetTitle">By Activity</h2>
+    <ul class="activity-list">
+      <li><a href="https://tango.here.events/"><span class="act-name">Tango</span><small>tango.here.events</small></a>
+        <p>Milongas, prácticas, festivals and Buenos Aires tours across the US and Canada</p></li>
+      <li><a href="https://curling.events/"><span class="act-name">Curling</span><small>curling.events</small></a>
+        <p>Bonspiels, championships and the Grand Slam, from the clubs to the worlds</p></li>
+    </ul>
+    <button type="button" class="city-close">Close</button>
+  </div>
+</div>
+
+<footer>
+  <div class="foot-inner">
+    <a class="gw" href="https://ghostwoodlabs.com/" target="_blank" rel="noopener" title="Ghostwood Labs">
+      <svg class="gw-logo" aria-hidden="true"><use href="#gw-mark"/></svg>
+      <p class="gw-credit"><strong>Ghostwood Sites</strong></p>
+    </a>
+    <div class="foot-map"><span class="keys"><span class="key"><i class="sw live"></i> live</span> <span class="key"><i class="sw soon"></i> coming soon</span></span> <span id="near" class="near" hidden></span> <span id="count" class="count"></span> <a class="privacy" href="privacy/">Privacy</a></div>
+  </div>
+</footer>
+<script src="map.js"></script>
+</body>
+</html>
